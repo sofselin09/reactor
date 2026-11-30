@@ -1,0 +1,1 @@
+{"name":"reactor-synth","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"bun --hot index.html","build":"bun build index.html --outdir dist --minify"},"dependencies":{"react":"^19.0.0","react-dom":"^19.0.0","tone":"^15.0.4","zustand":"^5.0.0"}}
