@@ -4,3 +4,5 @@
 Запуск: `bun install && bun run dev`. Сборка: `bun run build`.
 Клавиши 1–6 включают голоса, пробел запускает/останавливает, Esc останавливает всё.
 При разработке использован искусственный интеллект Codex.
+
+[Скринкаст работы инструмента](https://github.com/sofselin09/reactor/blob/main/screencast.mp4)

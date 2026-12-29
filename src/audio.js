@@ -52,7 +52,7 @@ export function play(){if(!engine)return;const s=useStore.getState();if(s.playin
 function updateAudio(s){
  if(!engine)return;
  const transition=s.auto ? .7 : .09;
- engine.master.gain.rampTo(s.playing ? s.master/100*.78 : 0,transition);
+ engine.master.gain.rampTo(s.playing ? s.master/100*2.0 : 0,transition);
  engine.voices.forEach((v,i)=>{
    v.gain.gain.rampTo(s.amounts[i]/100*levels[i],transition);
    v.filter.frequency.rampTo(300*Math.pow(32,s.heat/100)*(i===1?.85:1),transition);
